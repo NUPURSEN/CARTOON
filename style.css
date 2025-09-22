@@ -1,0 +1,17 @@
+*{margin: 0px;}
+#shin{background-image:linear-gradient(rgba(0, 0, 0, 0.9), rgba(0, 0, 0, 0.6)),url(img/Classic-Cartoons.webp);height: 810%;background-repeat: no-repeat;background-size: cover;width: 100%;}
+#order ul{display: flex;justify-content: space-around;background-color: rgb(199, 117, 117);padding: 1%;}
+#tittle{font-family: cursive;font-size: 20px;text-decoration: none;text-align: center;background-color: azure;padding: 2%;}
+#para3 h2{font-size: 30px;}
+#order ul li{list-style: none;}
+#order ul a{font-family: cursive;font-size: 20px;text-decoration: none;color: black;} 
+#para1{display: flex;}
+#para2 img{height: 520px;width: 40%;margin-left: 30%;margin-top: 4%; border: 5px solid black;}
+#para3 {margin-left: 6%;color: azure;margin-right: 8%;text-align: center;}
+#bar{display: flex;}
+
+
+
+
+
+
